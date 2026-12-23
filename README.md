@@ -97,7 +97,7 @@ App/
 ├── requirements.txt              # Project dependencies
 ├── .env.example                  # Environment variable template
 ├── .streamlit/
-│   └── config.toml               # Dark luxury theme tokens (#0E1117, #161B22, #D4AF37)
+│   └── config.toml               # Theme tokens (#0E1117, #161B22, #D4AF37)
 ├── config/
 │   └── settings.py               # Pydantic BaseSettings & LangSmith env configuration
 ├── domain/
