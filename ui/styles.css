@@ -1,0 +1,22 @@
+/* HotelOps theme tokens and container accents */
+:root {
+    --obsidian-charcoal: #0E1117;
+    --dark-slate: #161B22;
+    --slate-border: #262C36;
+    --champagne-gold: #D4AF37;
+    --gold-bubble: #2A2416;
+    --gold-bubble-border: #544519;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'Source Code Pro', monospace;
+}
+
+.st-key-admin_policy_card,
+.st-key-admin_login_card {
+    border-color: var(--gold-bubble-border) !important;
+    background-color: var(--dark-slate) !important;
+}
+
+.st-key-guest_welcome_card {
+    border-color: var(--slate-border) !important;
+    background-color: var(--dark-slate) !important;
+}
